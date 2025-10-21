@@ -1,0 +1,57 @@
+# Unreal Engine Basic Ignore Setup
+# -------------------------------
+
+# Ignore build and temp folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio files
+.vs/
+*.VC.db
+*.VC.opendb
+*.sln
+*.suo
+*.user
+*.userprefs
+
+# Backup and logs
+*.log
+*.tmp
+*.bak
+*.backup
+*.old
+
+# Ignore autosaves and caches
+*.autosave
+*.udk
+*.uasset.autosave
+*.umap.autosave
+
+# Ignore compiled shaders
+*.shadercache
+*.pch
+*.obj
+*.exe
+*.dll
+*.lib
+*.app
+*.ipa
+
+# Ignore platform builds
+Build/*
+!Build/Config/
+
+# Ignore local settings
+Config/DefaultEditorPerProjectUserSettings.ini
+Config/DefaultEditor.ini
+Config/EditorPerProjectUserSettings.ini
+
+# Ignore DerivedDataCache folders anywhere
+**/DerivedDataCache/
+
+# Ignore backup and temp folders anywhere
+**/Saved/Backup/
+**/Saved/Autosaves/
+**/Saved/Logs/
